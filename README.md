@@ -1,8 +1,8 @@
 # One-Star Reviews of Planet Earth
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun bounty](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/gemarizkyu/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b-entry/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
+[![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/gemarizkyu/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b-entry/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 
 A one-line, 1-star review of Planet Earth — written by a small
 deterministic program for the
@@ -41,3 +41,5 @@ python3 -c "t=open('/tmp/out/entry.txt',encoding='utf-8').read(); print(len(t));
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
